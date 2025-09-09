@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+streamlit
+transformers 
+torch
+python-dotenv
+ollama
